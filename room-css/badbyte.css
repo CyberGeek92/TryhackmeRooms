@@ -1,0 +1,174 @@
+/* Reset */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+/* Background */
+/* CSS lives in room-css/, images are in ../images/badbyte/ */
+body {
+  background: url("../writeups/BadByte/SkullBackground.jpg") no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Fira Code', monospace;
+  color: #fff;
+}
+
+/* Top navigation menu — no background, no shade */
+.top-menu {
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  font-size: 1.8rem;
+  font-weight: bold;
+  background: none;
+  padding: 25px 20px;
+  z-index: 1000;
+}
+
+.top-menu a {
+  color: #00ffcc;
+  text-decoration: none;
+  padding: 10px 15px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.top-menu a:hover {
+  color: #ff00ff;
+  text-shadow: 0 0 8px #ff00ff;
+}
+
+/* Content box */
+.content {
+  /*background: rgba(0, 0, 0, 0.7);*/
+  background: transparent;
+  max-width: 1400px;
+  margin: /*110px auto*/ 30px auto;
+  padding: 70px;
+  border-radius: 12px;
+  min-height: 92vh;
+}
+
+/* Headings */
+h1 {
+  font-size: 2.5rem;
+  color: #00ffcc;
+  text-align: center;
+}
+
+h2 {
+  margin-top: 40px;
+  color: #ff00ff;
+}
+
+/* Paragraph tweaks */
+.bigger-text {
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+/* Code blocks */
+pre {
+  background: rgba(0,0,0,0.8);
+  padding: 15px;
+  border-radius: 5px;
+  overflow-x: auto;
+  color: #00ff00;
+}
+
+/* Hide all tasks */
+.task {
+  display: none;
+}
+
+/* Show active task */
+.task.active {
+  display: block;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Page transition animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateX(30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* Navigation buttons */
+button {
+  background: #00ffcc;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin: 20px 5px 0 0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff00ff;
+  color: #fff;
+}
+
+/* Chapter list on summary page */
+.chapter-list {
+  list-style: none;
+  padding: 0;
+  margin: 40px 0;
+  text-align: center;
+}
+
+.chapter-list li {
+  margin: 15px 0;
+}
+
+.chapter-list button {
+  background: #111;
+  color: #00ffcc;
+  border: 1px solid #00ffcc;
+  padding: 14px 26px;
+  border-radius: 8px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.chapter-list button:hover {
+  background: #00ffcc;
+  color: #111;
+}
+
+/* Screenshot template */
+.screenshot {
+  display: block;
+  max-width: 90%;
+  margin: 20px auto;
+  border: 1px solid #ccc;
+  padding: 5px;
+  border-radius: 6px;
+  background: #000;
+}
+.screenshot-left {
+  display: block;
+  width: 900px;         /* Fixed width */
+  height: auto;         /* Maintain aspect ratio */
+  margin: 20px 0;
+  border: 1px solid #ccc;
+  padding: 5px;
+  border-radius: 6px;
+  background: #000;
+}
+.green-text {
+  color: #00ff00;
+  background: transparent;
+  font-family: 'Fira Code', monospace;
+  font-size: 1rem;
+}

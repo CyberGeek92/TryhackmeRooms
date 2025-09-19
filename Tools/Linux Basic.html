@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Linux Basics</title>
+  <link rel="stylesheet" href="tools.css">
+  <link rel="icon" href="favicon/Linux Basic.png" type="image/png">
+</head>
+<body>
+  <header>
+    <h1>🐧 Linux Basics</h1>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../Write-Ups/index.html">Write-Ups</a>
+      <a href="list.html">Tools</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Overview</h2>
+    <p>
+      <strong>Linux</strong> is a robust, open-source operating system built around the UNIX philosophy. It powers servers, desktops, mobile devices, and embedded systems. Command-line proficiency is essential for system administration, cybersecurity, and automation.
+    </p>
+
+    <h2>Core Capabilities</h2>
+    <ul>
+      <li>File and directory manipulation</li>
+      <li>User, group, and permission management</li>
+      <li>Process and resource monitoring</li>
+      <li>Package installation and updates</li>
+      <li>Networking and firewall configuration</li>
+      <li>Shell scripting and task automation</li>
+      <li>Service management via systemd</li>
+    </ul>
+
+    <h2>Basic Usage</h2>
+    <code>ls -l /var/log</code>
+    <p>Lists log files in <code>/var/log</code> with detailed metadata.</p>
+
+    <h2>Common Commands</h2>
+    <ul>
+      <li><strong>ls</strong> — List files</li>
+      <li><strong>cd</strong> — Change directory</li>
+      <li><strong>touch</strong> — Create empty file</li>
+      <li><strong>mkdir</strong> — Create directory</li>
+      <li><strong>rm</strong> — Delete file or directory</li>
+      <li><strong>mv</strong> — Move or rename</li>
+      <li><strong>cp</strong> — Copy file or directory</li>
+      <li><strong>cat</strong> — Display file contents</li>
+      <li><strong>nano / vim</strong> — Edit files</li>
+      <li><strong>chmod</strong> — Change permissions</li>
+      <li><strong>chown</strong> — Change ownership</li>
+      <li><strong>find</strong> — Search files</li>
+      <li><strong>grep</strong> — Search text patterns</li>
+    </ul>
+
+    <h2>Examples</h2>
+
+    <h3>Search for a string in logs</h3>
+    <code>grep "error" /var/log/syslog</code>
+
+    <h3>Find files modified in last 24 hours</h3>
+    <code>find /home -mtime -1</code>
+
+    <h3>Change ownership of a folder</h3>
+    <code>chown user:group /opt/scripts</code>
+
+    <h3>Recursively change permissions</h3>
+    <code>chmod -R 755 /var/www</code>
+
+    <h3>Redirect output to file</h3>
+    <code>ls -la > listing.txt</code>
+
+    <h2>File System Hierarchy</h2>
+    <ul>
+      <li><strong>/</strong> — Root directory</li>
+      <li><strong>/home</strong> — User directories</li>
+      <li><strong>/etc</strong> — Configuration files</li>
+      <li><strong>/var</strong> — Logs, spool files</li>
+      <li><strong>/usr</strong> — User binaries and libraries</li>
+      <li><strong>/bin</strong> — Essential binaries</li>
+      <li><strong>/opt</strong> — Optional software</li>
+      <li><strong>/tmp</strong> — Temporary files</li>
+      <li><strong>/dev</strong> — Device files</li>
+      <li><strong>/proc</strong> — Kernel and process info</li>
+    </ul>
+
+    <h2>User & Group Management</h2>
+    <ul>
+      <li><strong>adduser</strong> — Add new user</li>
+      <li><strong>passwd</strong> — Set password</li>
+      <li><strong>usermod</strong> — Modify user</li>
+      <li><strong>groupadd</strong> — Create group</li>
+      <li><strong>groups</strong> — Show user groups</li>
+      <li><strong>id</strong> — Show UID/GID</li>
+    </ul>
+
+    <h2>Networking Essentials</h2>
+    <ul>
+      <li><strong>ip a</strong> — Show interfaces</li>
+      <li><strong>ping</strong> — Test connectivity</li>
+      <li><strong>netstat</strong> — Show network stats</li>
+      <li><strong>ss</strong> — Show socket connections</li>
+      <li><strong>curl</strong> — Fetch web content</li>
+      <li><strong>nmap</strong> — Scan ports</li>
+      <li><strong>ufw</strong> — Manage firewall (Ubuntu)</li>
+    </ul>
+
+    <h2>System Services (systemd)</h2>
+    <ul>
+      <li><strong>systemctl status ssh</strong> — Check SSH service</li>
+      <li><strong>systemctl start nginx</strong> — Start service</li>
+      <li><strong>systemctl stop apache2</strong> — Stop service</li>
+      <li><strong>systemctl enable cron</strong> — Enable on boot</li>
+      <li><strong>journalctl -xe</strong> — View logs</li>
+    </ul>
+
+    <h2>Shell Scripting Basics</h2>
+    <code>
+#!/bin/bash<br>
+echo "Backup started..."<br>
+tar -czf backup.tar.gz /home/user<br>
+echo "Backup complete."
+    </code>
+    <p>Simple script to compress a user's home directory.</p>
+
+    <h2>Pro Tips</h2>
+    <ul>
+      <li>Use <code>man</code> for command documentation</li>
+      <li>Use <code>alias</code> to simplify frequent commands</li>
+      <li>Use <code>cron</code> for scheduled tasks</li>
+      <li>Use <code>df -h</code> and <code>du -sh</code> for disk usage</li>
+      <li>Use <code>history | grep</code> to find past commands</li>
+      <li>Use <code>set -x</code> in scripts to debug</li>
+    </ul>
+
+    <h2>Output & Results</h2>
+    <ul>
+      <li>Use <code>stdout</code> and <code>stderr</code> redirection</li>
+      <li>Use <code>tee</code> to log and display output</li>
+      <li>Use <code>exit</code> codes to signal success/failure</li>
+      <li>Use <code>logrotate</code> to manage log files</li>
+    </ul>
+
+    <h2>Final Thoughts</h2>
+    <p>
+      Linux is not just an OS—it's a toolbox. Mastering its CLI, scripting, and service management unlocks full control over your environment. Whether you're deploying servers, solving CTFs, or automating workflows, precision and fluency in Linux are non-negotiable.
+    </p>
+  </main>
+
+  <footer>
+    <p>© 2025 CyberGeek92 | Linux mastered 🧠</p>
+  </footer>
+</body>
+</html>
